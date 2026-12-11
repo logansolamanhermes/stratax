@@ -51,7 +51,7 @@ PAGES = [
 CFG = {
     "title": "STRATAX® Brand Identity Guidelines",
     "mantra": "MAPPED.",
-    "version": "SYSTEM v1.0",
+    "version": "SYSTEM v1.1",
     "copyright": "2026 STRATAX®. All terrain mapped.",
     "editBase": "https://github.com/logansolamanhermes/stratax/edit/main/content/",
     "feedback": "https://github.com/logansolamanhermes/stratax/issues/new?labels=feedback",

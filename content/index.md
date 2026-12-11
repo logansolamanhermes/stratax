@@ -1,6 +1,6 @@
 ---
 title: Overview & Contents
-updated: Source of record · v1.0
+updated: Source of record · v1.1
 file: index.md
 ---
 # OVERVIEW & CONTENTS
@@ -72,6 +72,7 @@ Every page reserves a fixed slot for its visual. Slots are listed here so the re
 
 ## CHANGE LOG
 
+- **v1.1** — Skin reskin: thermal-mapping telemetry skin — Deep Navy header and sidebar with layered-horizon wave chrome, Thermal Crimson heat-zone ticks, contour-line texture, Chalk paper sections. Content, structure and all 14 artworks unchanged.
 - **v1.0** — System published. Ten sections, fourteen reserved artworks, zero vector files received.
 - **v1.0** — Artwork Register now embeds the real image for every artwork: each register row shows a linked thumbnail of its SVG/JPG from assets/img/, with the filename kept as a small caption underneath — no filename-only references.
 - **v1.0** — Pure static HTML build: every page carries its full rendered content, navigation, crumbs, pager and footer baked in at build time, with site config and the search index inlined — no runtime fetch of content/_config.json, content/*.md or content/_search.json is needed to read a page. Added `.nojekyll` so the legacy Jekyll deployment can no longer drop underscore-prefixed files.
