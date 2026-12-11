@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
+<rect width="1600" height="700" fill="#F5F5F0"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#E03C31">FIG 09.1 — CO-BRAND LOCKUP</text>
+<text x="64" y="120" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#101820" text-anchor="start" font-weight="400">CORRECT — HORIZONTAL</text>
+<path d="M 78,166 Q 96,160 114,166 T 150,166" fill="none" stroke="#101820" stroke-width="4.0" stroke-linecap="round"/>
+<path d="M 78,182 Q 96,176 114,182 T 150,182" fill="none" stroke="#101820" stroke-width="4.0" stroke-linecap="round"/>
+<path d="M 78,198 Q 96,192 114,198 T 150,198" fill="none" stroke="#E03C31" stroke-width="4.0" stroke-linecap="round"/>
+<path d="M 78,214 Q 96,208 114,214 T 150,214" fill="none" stroke="#101820" stroke-width="4.0" stroke-linecap="round"/>
+<text textLength="330" lengthAdjust="spacingAndGlyphs" x="180" y="222" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="96" letter-spacing="-3" fill="#101820" text-anchor="start" font-weight="700">STRATAX</text>
+<text x="522" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" fill="#101820">®</text>
+<rect x="570" y="145" width="2" height="90" fill="#101820"/>
+<text x="571" y="270" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#55606B" text-anchor="middle" font-weight="400">1 PT · 1 PORTAL-HEIGHT</text>
+<rect x="620" y="160" width="70" height="70" fill="none" stroke="#101820" stroke-width="2"/>
+<text x="710" y="215" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="64" letter-spacing="-3" fill="#101820" text-anchor="start" font-weight="700">PARTNER</text>
+<text x="64" y="320" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#55606B" text-anchor="start" font-weight="400">STRATAX AT 1.2X · PARTNER AT 1.0X · STRATAX FIRST, ALWAYS</text>
+<text x="64" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#101820" text-anchor="start" font-weight="400">STACKED VARIANT — STRATAX TOP</text>
+<path d="M 62,414 Q 74,410 86,414 T 110,414" fill="none" stroke="#101820" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M 62,425 Q 74,420 86,425 T 110,425" fill="none" stroke="#101820" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M 62,435 Q 74,431 86,435 T 110,435" fill="none" stroke="#E03C31" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M 62,446 Q 74,442 86,446 T 110,446" fill="none" stroke="#101820" stroke-width="2.6" stroke-linecap="round"/>
+<text x="130" y="446" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="64" letter-spacing="-3" fill="#101820" text-anchor="start" font-weight="700">STRATAX</text>
+<line x1="64" y1="480" x2="500" y2="480" stroke="#101820" stroke-width="1"/>
+<rect x="64" y="510" width="48" height="48" fill="none" stroke="#101820" stroke-width="2"/>
+<text x="130" y="544" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#101820" text-anchor="start" font-weight="700">PARTNER</text>
+<text x="900" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#E03C31" text-anchor="start" font-weight="400">EQUAL SIZING — PROHIBITED</text>
+<path d="M 892,414 Q 904,410 916,414 T 940,414" fill="none" stroke="#101820" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M 892,425 Q 904,420 916,425 T 940,425" fill="none" stroke="#101820" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M 892,435 Q 904,431 916,435 T 940,435" fill="none" stroke="#E03C31" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M 892,446 Q 904,442 916,446 T 940,446" fill="none" stroke="#101820" stroke-width="2.6" stroke-linecap="round"/>
+<text x="960" y="446" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#101820" text-anchor="start" font-weight="700">STRATAX</text>
+<rect x="1300" y="410" width="40" height="40" fill="none" stroke="#101820" stroke-width="2"/>
+<text x="1350" y="444" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#101820" text-anchor="start" font-weight="700">PARTNER</text>
+<line x1="880" y1="400" x2="1536" y2="580" stroke="#E03C31" stroke-width="4"/>
+<text x="900" y="620" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#E03C31" text-anchor="start" font-weight="400">PROHIBITED — EQUAL SIZING</text>
+<text x="64" y="680" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#55606B" text-anchor="start" font-weight="400">MIN. WIDTH 120 PX DIGITAL / 40 MM PRINT · CLEAR SPACE 1 PORTAL-HEIGHT AROUND COMPOSITE</text>
+</svg>

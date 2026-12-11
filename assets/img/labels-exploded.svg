@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img">
+<rect width="1600" height="1100" fill="#F5F5F0"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#E03C31">FIG 08.1 — APPAREL &amp; LABELING · EXPLODED VIEW</text>
+<path d="M650 120 L760 120 L800 90 L840 120 L950 120 L1040 190 L990 260 L950 240 L950 420 L650 420 L650 240 L610 260 L560 190 Z" fill="none" stroke="#101820" stroke-width="2"/>
+<text x="800" y="470" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#55606B" text-anchor="middle" font-weight="400">GARMENT — 3-LAYER ALPINE SHELL</text>
+<line x1="700" y1="180" x2="420" y2="540" stroke="#101820" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="800" y1="420" x2="800" y2="540" stroke="#101820" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="920" y1="400" x2="1180" y2="540" stroke="#101820" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="64" y="580" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#101820" text-anchor="start" font-weight="400">(A) SATIN NECK LABEL — 40 × 18 MM</text>
+<rect x="64" y="600" width="440" height="180" fill="#101820"/>
+<path d="M 112,637 Q 120,634 127,637 T 142,637" fill="none" stroke="#F5F5F0" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M 112,644 Q 120,641 127,644 T 142,644" fill="none" stroke="#F5F5F0" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M 112,650 Q 120,648 127,650 T 142,650" fill="none" stroke="#F5F5F0" stroke-width="2.0" stroke-linecap="round"/>
+<path d="M 112,657 Q 120,654 127,657 T 142,657" fill="none" stroke="#F5F5F0" stroke-width="2.0" stroke-linecap="round"/>
+<text x="150" y="662" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="30" letter-spacing="-0.9" font-weight="700" fill="#F5F5F0">STRATAX®</text>
+<text x="64" y="740" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#F5F5F0">YOU ARE NOW MAPPED.</text>
+<text x="64" y="820" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#55606B" text-anchor="start" font-weight="400">DAMASK 2/2 TWILL · CHALK THREAD · BAR-TACK, 6 STITCHES</text>
+<text x="580" y="580" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#101820" text-anchor="start" font-weight="400">(B) INTERIOR HEAT-ZONE PATCH — 60 × 40 MM</text>
+<rect x="580" y="600" width="440" height="180" fill="#101820"/>
+<ellipse cx="800" cy="690" rx="90" ry="40" fill="none" stroke="#E03C31" stroke-width="3"/>
+<ellipse cx="800" cy="690" rx="140" ry="62" fill="none" stroke="#E03C31" stroke-width="2" opacity="0.7"/>
+<ellipse cx="800" cy="690" rx="185" ry="82" fill="none" stroke="#F5F5F0" stroke-width="1" opacity="0.6"/>
+<text x="800" y="700" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#F5F5F0" text-anchor="middle" font-weight="400">ZONE 3 · CORE</text>
+<text x="580" y="820" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#55606B" text-anchor="start" font-weight="400">3 ZONES — CORE · UNDERARM · KIDNEY · THERMAL CRIMSON THREAD</text>
+<text x="1096" y="580" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#101820" text-anchor="start" font-weight="400">(C) EXTERIOR HEM TAB — 12 × 12 MM</text>
+<rect x="1096" y="600" width="180" height="180" fill="#E03C31"/>
+<path d="M 1222,666 Q 1240,660 1258,666 T 1294,666" fill="none" stroke="#F5F5F0" stroke-width="4.0" stroke-linecap="round"/>
+<path d="M 1222,682 Q 1240,676 1258,682 T 1294,682" fill="none" stroke="#F5F5F0" stroke-width="4.0" stroke-linecap="round"/>
+<path d="M 1222,698 Q 1240,692 1258,698 T 1294,698" fill="none" stroke="#F5F5F0" stroke-width="4.0" stroke-linecap="round"/>
+<path d="M 1222,714 Q 1240,708 1258,714 T 1294,714" fill="none" stroke="#F5F5F0" stroke-width="4.0" stroke-linecap="round"/>
+<text x="1096" y="820" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#55606B" text-anchor="start" font-weight="400">THERMAL CRIMSON GROUND · 6 MM CHALK HORIZON</text>
+<text x="1096" y="850" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#55606B" text-anchor="start" font-weight="400">BOTTOM LEFT HEM · 25 MM FROM SIDE SEAM</text>
+<line x1="64" y1="900" x2="1536" y2="900" stroke="#101820" stroke-width="1"/>
+<text x="64" y="940" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#55606B" text-anchor="start" font-weight="400">STITCH: 12 PER INCH · FLATLOCK AT SEAMS · BARTACK INDICATED BY HAIRLINES</text>
+<text x="64" y="970" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#55606B" text-anchor="start" font-weight="400">QUALITY GATE: LABEL CENTRED ±1 MM · HEM HORIZON STRAIGHT, NOT SKEWED · NO THREAD TAIL</text>
+<text x="64" y="1040" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#55606B" text-anchor="start" font-weight="400">CARE: WASH COLD · LINE DRY · NO SOFTENER</text>
+</svg>
