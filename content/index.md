@@ -79,6 +79,7 @@ Every page reserves a fixed slot for its visual. Slots are listed here so the re
 ## CHANGE LOG
 
 - **v1.4** — Venture Builder launch package (Modules 2–4) added after §09: Module 2 Factory Sourcing Matrix (6 verified China & Vietnam manufacturers), Module 3 Launch Budget & Q1–Q4 Financial Projection on $150,000 seed capital, Module 4 Go-To-Market 90-day Roadmap. Brand Identity & Verbal Architecture (§01–§09) unchanged.
+- **v2.0** — Deep-skin retrofit: distinct thermal dashboard skeleton (76px icon rail, thermal gauge bar under the masthead, right gauge panel); all 11 SVG diagrams redrawn in the brand's diagram style. Figure grade matched to the dashboard skeleton. Modules 2–4 copy and figures unchanged.
 - **v1.1** — Skin reskin: thermal-mapping telemetry skin — Deep Navy header and sidebar with layered-horizon wave chrome, Thermal Crimson heat-zone ticks, contour-line texture, Chalk paper sections. Content, structure and all 14 artworks unchanged.
 - **v1.0** — System published. Ten sections, fourteen reserved artworks, zero vector files received.
 - **v1.0** — Artwork Register now embeds the real image for every artwork: each register row shows a linked thumbnail of its SVG/JPG from assets/img/, with the filename kept as a small caption underneath — no filename-only references.
